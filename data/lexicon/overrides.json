@@ -1,0 +1,8 @@
+{
+  "_help": "Server-specific adjustments to en.json. set_tier: change a term's tier by its id (mild | strong | hard). add: your own words/phrases (same match syntax: '|' separates alternatives). ignore: ids to drop entirely. Restart or /dev reload cogs.moderation after editing.",
+  "set_tier": {
+    "retard": "hard"
+  },
+  "add": [],
+  "ignore": []
+}

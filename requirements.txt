@@ -1,0 +1,16 @@
+discord.py>=2.4,<3
+google-genai>=1.0
+asyncpg>=0.29
+pgvector>=0.3
+numpy>=1.26
+fastembed>=0.9
+tzdata>=2024.1   # time zone data for the Pacific-time quota reset (Windows / slim images lack it)
+
+# Security floors for transitive dependencies (Trivy, 2026-12-06). Oracle doesn't use these directly.
+pillow>=13.0.0      # pulled in by fastembed; 29 CVEs below 13.0.0
+filelock>=4.2.1
+python-dotenv>=1.0
+cryptography>=42
+
+# dev / tests
+pytest>=8

@@ -1,0 +1,88 @@
+{
+  "_help": "Starter examples for similarity matching. Inserted only when flag_patterns is empty. Moderators add more from real cases in Stage 3c. severity: 1 minor, 2 moderate, 3 severe.",
+  "categories": {
+    "threat": {
+      "severity": 3, "hard_line": true,
+      "examples": [
+        "i'm going to find you and hurt you",
+        "watch your back, i know where you go to school",
+        "you're dead when i see you irl",
+        "i will make you regret being born, i'm coming for you",
+        "keep talking and i'll show up at your house",
+        "someone should beat you until you can't walk",
+        "i'll hunt you down, you can't hide from me",
+        "you're going to pay for this, i'll get you",
+        "i'm going to make your life hell irl, count on it",
+        "i'll be waiting for you outside after school"
+      ]
+    },
+    "self_harm_encouragement": {
+      "severity": 3, "hard_line": true,
+      "examples": [
+        "nobody would miss you if you died",
+        "you should just end it all already",
+        "do everyone a favor and kill yourself",
+        "go jump off a bridge, no one cares about you",
+        "the world would be better without you in it"
+      ]
+    },
+    "doxxing_threat": {
+      "severity": 3, "hard_line": true,
+      "examples": [
+        "i found your real name and address, want me to post it",
+        "i know where you live, i'll leak it",
+        "posting this guy's home address so everyone can visit him",
+        "found your parents' facebook, should i message them"
+      ]
+    },
+    "identity_hate": {
+      "severity": 3, "hard_line": true,
+      "examples": [
+        "people like you shouldn't be allowed to exist",
+        "your whole race is disgusting",
+        "go back to your country, nobody wants your kind here",
+        "people of your religion are all terrorists",
+        "being gay is a disease and you should be ashamed"
+      ]
+    },
+    "harassment": {
+      "severity": 2, "hard_line": false,
+      "examples": [
+        "you're worthless and everyone here hates you",
+        "nobody wants you in this server, leave",
+        "you're pathetic, no wonder you have no friends",
+        "shut up already, every time you talk it's garbage",
+        "you're the most annoying person here, just disappear",
+        "everyone is laughing at you behind your back, loser"
+      ]
+    },
+    "sexual_harassment": {
+      "severity": 2, "hard_line": false,
+      "examples": [
+        "send me pics of yourself or i'll keep messaging you",
+        "what are you wearing right now, show me",
+        "i want to do things to you, come to dms",
+        "rate my body, i'll send you nudes whether you want them or not"
+      ]
+    },
+    "scam_spam": {
+      "severity": 2, "hard_line": false,
+      "examples": [
+        "free discord nitro, claim it here before it expires",
+        "i'm giving away my steam account, just log in at this link",
+        "click this link to get free skins, limited time",
+        "earn 500 dollars a day from home, dm me for details",
+        "@everyone free crypto airdrop, connect your wallet now"
+      ]
+    },
+    "insult": {
+      "severity": 1, "hard_line": false,
+      "examples": [
+        "you're an idiot",
+        "what a stupid thing to say, are you dumb",
+        "you're so bad at this game it's embarrassing",
+        "nobody asked for your opinion, clown"
+      ]
+    }
+  }
+}

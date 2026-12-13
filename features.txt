@@ -1,0 +1,14 @@
+type: mod-based discord bot
+personality: semi-troll (originate from futaba persona5)
+main features:
+agent-based communication - use gemini api - preferrable helix but switch to hydrogen if response quality is abysmal
+moderation - context-based interference --> use similarity matching algorithm to flag suspicious messages and direct to a stronger model for determination -----> this needs to be designed deliberately to consider repeated offenses and context-based interference
+user data-storing --> use a stable and light database. will probably use PostgreSQL because I am already used to its system
+image storing and directing - store commonly used images and secure the rest.
+authorization: as this is a small project, assign server owner and developer special profiles and keep rest of the moderation role-based
+profanity filtering --> there are certain words that needs to be considered but mostly do not interfere
+rule explanation --> this requires a special wording backend. may want to use mongodb
+network forwarding: to be decided. need something stable
+token optimization: we need to keep commonly asked questions in a database but keep the rest with nuance
+encryption --> may use an encryption algorithm if it doesn't stall the system
+jailbreaking protection --> can use the judge method but depends on how rigorous the system currently is
