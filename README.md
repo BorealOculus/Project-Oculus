@@ -1,6 +1,6 @@
 # Oracle
 
-A Discord bot for a single server: a semi-troll hacker-gremlin persona that chats and moderates. Gemini is the brain.
+A Discord bot for a single server: a semi-troll technical persona that chats and moderates. Gemini is the brain.
 - **helix:** `gemini-3.5-flash-lite`, used for chat.
 - **hydrogen:** `gemini-3.5-flash`, used for judging, memory and rule wordings.
 
